@@ -1,0 +1,17 @@
+{
+  "name": "doc-book-course-chapter-architect",
+  "displayName": "Outlining Non-Fiction Books, Guides, and Course Syllabi (Lập dàn ý sách phi hư cấu, cẩm nang và giáo trình khóa học)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/doc-book-course-chapter-architect",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Outlining Non-Fiction Books, Guides, and Course Syllabi | Lập dàn ý sách phi hư cấu, cẩm nang và giáo trình khóa học - Kiến trúc dàn ý toàn diện cho sách phi hư cấu",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply doc-book-course-chapter-architect (Lập dàn ý sách phi hư cấu, cẩm nang và giáo trình khóa học) to my current task",
+    "Validate inputs and checklist for doc-book-course-chapter-architect"
+  ]
+}
